@@ -6,3 +6,4 @@ I was following this project in [youtube](https://www.youtube.com/watch?v=I8TRkE
 2. [Working Application](https://github.com/RicardoSysTest/PersonalBlog/wiki/02-Create-Your-First-App)
 3. [Data Models in Django](https://github.com/RicardoSysTest/PersonalBlog/wiki/03-Display-Detail-Page)
 4. [Display Detail View](https://github.com/RicardoSysTest/PersonalBlog/wiki/04-Display-Detail-View)
+5. [Add Comments to A Post](https://github.com/RicardoSysTest/PersonalBlog/wiki/05-Create-Comments-Function-to-the-Post)
