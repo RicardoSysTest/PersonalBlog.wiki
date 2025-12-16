@@ -2,7 +2,7 @@
 
 1. To add comments we need to create another model in our database. Open the file `blog/models.py` and here we need to create the new model:
 ```py
-class Comment(model.Model):
+class Comment(models.Model):
     #When you delete a post you delete all the comments related to this post
     post = models.ForeingKey(Post, related_name='comments', on_delete=models.CASCADE)
     name = models.ChartField(max_length=255)
