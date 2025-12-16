@@ -4,8 +4,8 @@
 ```py
 class Comment(models.Model):
     #When you delete a post you delete all the comments related to this post
-    post = models.ForeingKey(Post, related_name='comments', on_delete=models.CASCADE)
-    name = models.ChartField(max_length=255)
+    post = models.ForeignKey(Post, related_name='comments', on_delete=models.CASCADE)
+    name = models.CharField(max_length=255)
     email = models.EmailField()
     body = models.TextField()
     created_at = models.DateTimeField(auto_now_add = True)
@@ -64,7 +64,7 @@ class Comment(models.Model):
                 * The form.as_p will generate the HTML that we need 
                 * Add the secutiry token: {csrf_token}
                 -->
-                <form method="post">
+                <form method="POST">
                     {% csrf_token %}
                     {{ form.as_p }}
                     <div class="field">
