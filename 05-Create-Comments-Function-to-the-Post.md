@@ -99,7 +99,7 @@ and check if the form was submity
             #Create new instance and pass the new data
             form = CommentForm(request.POST)
 
-            if form.is_valid()
+            if form.is_valid():
                 #To avoid issues with the Forein Key dont'send this
                 comment = form.save(commit = False)
                 comment.post = post
